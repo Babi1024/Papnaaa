@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toretto Crew Cars</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Toretto Crew Cars</h1>
+      <p>Icons behind the wheel — Dom, Brian, Letty, Han, Gisele, Roman, Tej</p>
+    </header>
+
+    <main class="car-gallery">
+      <div class="car-card" onclick="openModal('modal-dom')">
+        <img src="/Toretto.jpg" alt="Dom's Charger" />
+        <h2>Dominic Toretto – 1970 Dodge Charger</h2>
+      </div>
+
+      <div class="car-card" onclick="openModal('modal-brian')">
+        <img src="/skyline.jpg" alt="Brian's Skyline" />
+        <h2>Brian O’Conner – Nissan Skyline GT‑R R34</h2>
+      </div>
+
+      <div class="car-card" onclick="openModal('modal-letty')">
+        <img src="/Lettyy.jpg" alt="Letty's Corvette" />
+        <h2>Letty Ortiz – 1966 Corvette Stingray</h2>
+      </div>
+
+      <div class="car-card" onclick="openModal('modal-han')">
+        <img src="/Han.jpg" alt="Han's RX‑7" />
+        <h2>Han Lue – Mazda RX‑7 Veilside</h2>
+      </div>
+
+      <div class="car-card" onclick="openModal('modal-gisele')">
+        <img src="/Giselle.jpg" alt="Gisele's Porsche Cayman" />
+        <h2>Gisele Yashar – Porsche Cayman (TechArt)</h2>
+      </div>
+
+      <div class="car-card" onclick="openModal('modal-roman')">
+        <img src="/Roman.jpg" alt="Roman's Lamborghini" />
+        <h2>Roman Pearce – Lamborghini Murciélago</h2>
+      </div>
+
+      <div class="car-card" onclick="openModal('modal-tej')">
+        <img src="/Tej.jpg" alt="Tej's Mercedes AMG" />
+        <h2>Tej Parker – Mercedes‑AMG GT</h2>
+      </div>
+    </main>
+
+    <!-- Popups / Modals -->
+    <div class="modal" id="modal-dom">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal-dom')">&times;</span>
+        <h2>Dom – 1970 Dodge Charger</h2>
+        <p>
+          Dom’s signature car. A muscle icon with raw power and deep emotional
+          ties throughout the series. :contentReference[oaicite:0]{index=0}
+        </p>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-brian">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal-brian')">&times;</span>
+        <h2>Brian – Nissan Skyline GT‑R R34</h2>
+        <p>
+          One of Brian’s most-loved JDM cars, featured in multiple films.
+          :contentReference[oaicite:1]{index=1}
+        </p>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-letty">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal-letty')">&times;</span>
+        <h2>Letty – 1966 Corvette Stingray</h2>
+        <p>Letty drove a restored ’66 Corvette in The Fate of the Furious.</p>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-han">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal-han')">&times;</span>
+        <h2>Han – Mazda RX‑7 Veilside</h2>
+        <p>Han’s drifting legend car, seen in Tokyo Drift and other films.</p>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-gisele">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal-gisele')">&times;</span>
+        <h2>Gisele – Porsche Cayman (TechArt)</h2>
+        <p>Gisele drove a TechArt-modified Porsche Cayman in Fast & Furious.</p>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-roman">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal-roman')">&times;</span>
+        <h2>Roman – Lamborghini Murciélago</h2>
+        <p>
+          Roman rides a flashy Lamborghini in one of the ice‑mission scenes.
+        </p>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-tej">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal-tej')">&times;</span>
+        <h2>Tej – Mercedes‑AMG GT</h2>
+        <p>In Fast 8, Tej is seen with a Mercedes‑AMG GT.</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2025 Fast & Furious Crew Showcase</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

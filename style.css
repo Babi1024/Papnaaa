@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #111;
+  color: #fff;
+}
+
+header {
+  background-color: #1a1a1a;
+  padding: 2rem;
+  text-align: center;
+  border-bottom: 3px solid #e10600;
+}
+
+header h1 {
+  color: #e10600;
+  font-size: 2.8rem;
+}
+
+header p {
+  color: #ccc;
+}
+
+.car-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.car-card {
+  width: 260px;
+  background-color: #222;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(225, 16, 0, 0.4);
+  transition: transform 0.3s ease, background-color 0.3s;
+}
+
+.car-card:hover {
+  transform: scale(1.05);
+  background-color: #2a2a2a;
+}
+
+.car-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.car-card h2 {
+  text-align: center;
+  padding: 1rem;
+  font-size: 1.2rem;
+  color: #e10600;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+}
+
+.modal-content {
+  background-color: #1c1c1c;
+  margin: 8% auto;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 80%;
+  max-width: 500px;
+  color: #fff;
+  position: relative;
+  box-shadow: 0 0 20px rgba(225, 16, 0, 0.6);
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 2rem;
+  color: #e10600;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #000;
+  color: #777;
+}
